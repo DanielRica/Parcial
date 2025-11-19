@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.preparcial5.controllers.MedicsController"
+            stylesheets="@css/productos.css"
+            styleClass="background-pane"
+            prefWidth="800" prefHeight="580">
+
+    <children>
+        <VBox spacing="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20"
+              AnchorPane.topAnchor="20" AnchorPane.bottomAnchor="20">
+
+            <Label text="Lista de medicos" styleClass="title-label"/>
+
+            <!-- FORMULARIO -->
+            <HBox spacing="30">
+
+                <VBox spacing="10" prefWidth="300">
+                    <Label text="ID:" styleClass="form-label"/>
+                    <TextField fx:id="txtId" styleClass="text-field" promptText="P001"/>
+
+                    <Label text="Nombre:" styleClass="form-label"/>
+                    <TextField fx:id="txtName" styleClass="text-field" promptText="Gustav"/>
+
+                    <Label text="Turno:" styleClass="form-label"/>
+                    <ComboBox fx:id="cbShift" promptText="Seleccione turno" />
+
+                    <Label text="Categoría:" styleClass="form-label"/>
+                    <TextField fx:id="txtCategory" styleClass="text-field" promptText="Cirujano"/>
+                </VBox>
+
+                <!-- BOTONES -->
+                <VBox spacing="15" alignment="TOP_CENTER" prefWidth="150">
+                    <Button text="💾 Guardar" styleClass="primary-btn"  onAction="#OnSave"/>
+                    <Button text="✏ Modificar" styleClass="secondary-btn" onAction="#OnEdit"/>
+                    <Button text="🗑 Eliminar"  styleClass="danger-btn"   onAction="#OnDelete"/>
+                </VBox>
+
+            </HBox>
+
+            <!-- TABLA -->
+            <TableView fx:id="tblMedics" prefHeight="300" styleClass="table-view">
+                <columns>
+                    <TableColumn fx:id="colId"    text="ID"     prefWidth="100"/>
+                    <TableColumn fx:id="colName"  text="Nombre" prefWidth="200"/>
+                    <TableColumn fx:id="colShift" text="Turno" prefWidth="120"/>
+                    <TableColumn fx:id="colCategory" text="Categoría"  prefWidth="100"/>
+                </columns>
+            </TableView>
+
+        </VBox>
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,45 @@
+.background-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #eaffea);
+    -fx-padding: 20;
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #356835;
+}
+
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #8fd88b;
+    -fx-border-radius: 8;
+}
+
+.primary-btn {
+    -fx-background-color: #7cd77a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #6cc96b;
+}
+
+.secondary-btn {
+    -fx-background-color: #b7efb3;
+    -fx-text-fill: #204820;
+    -fx-background-radius: 8;
+}
+
+.danger-btn {
+    -fx-background-color: #ff6f6f;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+
+.table-view {
+    -fx-border-color: #9ee49b;
+    -fx-background-radius: 10;
+}

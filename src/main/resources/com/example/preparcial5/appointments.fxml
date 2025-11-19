@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.preparcial5.controllers.AppointmentsController"
+            stylesheets="@css/ventas.css"
+            styleClass="background-pane"
+            prefWidth="800" prefHeight="580">
+
+    <children>
+        <VBox spacing="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20"
+              AnchorPane.topAnchor="20" AnchorPane.bottomAnchor="20">
+
+            <Label text="Asignar cita" styleClass="title-label"/>
+
+            <HBox spacing="40">
+
+                <!-- FORMULARIO -->
+                <VBox spacing="12" prefWidth="350">
+                    <Label text="Paciente:"/>
+                    <ComboBox fx:id="cbPatient" promptText="Selecciona un paciente"/>
+
+                    <Label text="Medico:"/>
+                    <ComboBox fx:id="cbMedic" onAction="#OnMedicSelected"
+                              promptText="Selecciona un medico"/>
+
+                    <Label text="Hora:"/>
+                    <ComboBox fx:id="cbTime" promptText="Seleccione hora" />
+
+                    <Label text="Precio:"/>
+                    <TextField fx:id="txtPrice" text="0" styleClass="price-label"/>
+                </VBox>
+
+                <!-- BOTÓN -->
+                <VBox spacing="10" alignment="TOP_CENTER">
+                    <Button text="💾 Registrar cita" styleClass="register-btn" onAction="#OnRegisterAppointment"/>
+                </VBox>
+
+            </HBox>
+
+            <!-- TABLA -->
+            <TableView fx:id="tblAppointments" prefHeight="300" styleClass="table-view">
+                <columns>
+                    <TableColumn fx:id="colDate"   text="Fecha"    prefWidth="140"/>
+                    <TableColumn fx:id="colTime"   text="Hora" prefWidth="120"/>
+                    <TableColumn fx:id="colPatient" text="Paciente"  prefWidth="180"/>
+                    <TableColumn fx:id="colMedic"   text="Medico" prefWidth="180"/>
+                    <TableColumn fx:id="colPrice"  text="Precio"     prefWidth="120"/>
+                </columns>
+            </TableView>
+
+        </VBox>
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,43 @@
+.background-pane {
+    -fx-background-color: linear-gradient(to bottom, #f7fff7, #d8ffd8);
+    -fx-padding: 20;
+}
+
+/* Títulos principales */
+.title-label {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f5f2f;
+}
+
+/* Labels importantes */
+.price-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f772f;
+}
+
+.subtotal-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #145214;
+}
+
+/* Botón registrar */
+.register-btn {
+    -fx-background-color: #75d66f;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+}
+
+.register-btn:hover {
+    -fx-background-color: #65c35f;
+}
+
+/* Tabla */
+.table-view {
+    -fx-background-radius: 10;
+    -fx-border-color: #a6e3a1;
+}

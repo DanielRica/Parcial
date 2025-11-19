@@ -1,0 +1,64 @@
+.background-pane {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #ddffdd);
+    -fx-padding: 20;
+}
+
+/* Título */
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3b6e3b;
+}
+
+/* Formularios */
+.form-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2f4f2f;
+}
+
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #a6e3a1;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.2;
+}
+
+/* Botones */
+.primary-btn {
+    -fx-background-color: #7edc74;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #6ec466;
+}
+
+.secondary-btn {
+    -fx-background-color: #a5f3a4;
+    -fx-text-fill: #145214;
+    -fx-background-radius: 8;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #91e491;
+}
+
+.danger-btn {
+    -fx-background-color: #ff6b6b;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #e35454;
+}
+
+/* Tabla */
+.table-view {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #a6e3a1;
+}
